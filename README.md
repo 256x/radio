@@ -5,7 +5,7 @@ Unseen, yet close.
 A minimalist internet radio player for Android.
 
 <p>
-  <a href="https://github.com/256x/radio/releases/latest"><img src="https://img.shields.io/github/v/release/256x/radio?label=GitHub%20Release"></a>&nbsp;<img src="https://img.shields.io/badge/Android-9%2B-blue">&nbsp;<img src="https://img.shields.io/badge/license-MIT-lightgrey">
+  <a href="https://github.com/256x/radio/releases/latest"><img src="https://img.shields.io/github/v/release/256x/radio?label=githubrelease"></a>&nbsp;<img src="https://img.shields.io/badge/android-9%2B-blue">&nbsp;<img src="https://img.shields.io/badge/license-mit-lightgrey">
 </p>
 
 [User Guide](./docs/USER_GUIDE.md)
